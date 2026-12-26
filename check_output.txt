@@ -1,0 +1,72 @@
+lean -j1 -o Kernel.olean Kernel.lean
+'BLTP.Bessel.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Bessel.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.compareK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.compareP' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Barriers.olean Barriers.lean
+'BLTP.Bessel.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Bessel.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Bessel.at_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o History.olean History.lean
+'BLTP.History.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.History.dratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o TailKernel.olean TailKernel.lean
+'BLTP.Bessel.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Bessel.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o PrefixBound.olean PrefixBound.lean
+'BLTP.History.prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.History.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o TailBound.olean TailBound.lean
+'BLTP.History.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.History.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Force.olean Force.lean
+'BLTP.History.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.History.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Lag.olean Lag.lean
+'BLTP.Path.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.dmono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Change.olean Change.lean
+'BLTP.Path.wLag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.fLag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Sign.olean Sign.lean
+'BLTP.Solution.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Solution.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Solution.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Speed.olean Speed.lean
+'BLTP.speed_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Modulus.olean Modulus.lean
+'BLTP.Bessel.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Bessel.modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Dominated.olean Dominated.lean
+'BLTP.Path.major' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.diffF' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Feedback.olean Feedback.lean
+'BLTP.Path.cFeedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Path.lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Weight.olean Weight.lean
+'BLTP.Input.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Input.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Existence.olean Existence.lean
+'BLTP.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Series.olean Series.lean
+'BLTP.dS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o Unique.olean Unique.lean
+'BLTP.Solution.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.Solution.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j1 -o PC5596.olean PC5596.lean
+'BLTP.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BLTP.pc5596' depends on axioms: [propext, Classical.choice, Quot.sound]
+python -I verify.py
+K5(25-u) coefficients in u, with polynomial argument z^2: 138379/99090432 51839/33030144 3343/49545216 569/247726080 1/165150720 1/2477260800
+Integral lower bound: 58091438375/42509795328
+P(5) bracket: -17470274417/266355081216 -76902383/1189085184
+K(5) bracket: 138379/99090432 36334393/19025362944
+Energy upper bound: 59/480
+Force bounds: -6/125 -9/250
+Bootstrap improvement: 1/250
