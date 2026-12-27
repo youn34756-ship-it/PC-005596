@@ -12,3 +12,6 @@ Times below are UTC, 2026-12-26. The trace contains selected original timestampe
 
 - 17:21–17:26. Verified the fixed point, identified the series by termwise differentiation, proved uniqueness by encoding every solution as a fixed point, and restored physical velocity. Rechecked the official contributions snapshot (5,002 entries) and all-state GitHub search, with no matching PC-5596 entry. Replayed all 19 Lean files in a separate directory and ran `python -I verify.py`. All 45 axiom reports contain only propext, Classical.choice and Quot.sound. The independent exact calculation gives energy ≤ 59/480 and a strict bootstrap margin of 1/250. No official verifier is supplied.
 
+## 2026-12-27 · Full statement replay
+
+Proved both directions of the time, velocity and momentum transformations, including the improper integral. Added BLTP.pc5596_physical for the dimensional problem. Rebuilt all 21 modules in an empty directory using Lean 4.35.0, four threads and the pinned Mathlib cache. Compared sources byte for byte. All 47 dependency reports used only standard axioms. The independent arithmetic checks passed. No official checker is provided.
